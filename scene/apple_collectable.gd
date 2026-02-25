@@ -9,7 +9,7 @@ func set_item(new_item: InvItem) -> void:
 func _ready() -> void:
 	$AnimationPlayer.play("fallingfromtree")
 	await get_tree().create_timer(1.5).timeout
-	$AnimationPlayer.play("idle") # or "fade" if you want
+	$AnimationPlayer.stop() # hold position after falling
 	# now it just sits there until picked up
 
 func _on_body_entered(body: Node) -> void:

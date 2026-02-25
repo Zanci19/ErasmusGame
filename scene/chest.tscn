@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://vvf3e0dqp3dy" path="res://scene/chest.gd" id="1_num40"]
 [ext_resource type="PackedScene" uid="uid://ncwrn5skqif4" path="res://scene/loot_on_floor.tscn" id="2_pqyof"]
 [ext_resource type="PackedScene" uid="uid://db4gdeye8eupa" path="res://scene/stick_collectable.tscn" id="3_6u8te"]
+[ext_resource type="PackedScene" uid="uid://do1q1n284npmu" path="res://scene/loot_on_floor_apple.tscn" id="4_apple"]
 [ext_resource type="Texture2D" uid="uid://0ng88tsdvlhx" path="res://art/environment/Wooden Chest 2 Sprites/Wooden Chest 2 - frame  00.png" id="4_w21yn"]
 [ext_resource type="Texture2D" uid="uid://bscm1whee7pje" path="res://art/environment/Wooden Chest 2 Sprites/Wooden Chest 2 - frame  01.png" id="5_iujxo"]
 [ext_resource type="Texture2D" uid="uid://fn6ntnf1sh6j" path="res://art/environment/Wooden Chest 2 Sprites/Wooden Chest 2 - frame  02.png" id="6_isxdh"]
@@ -51,7 +52,7 @@ size = Vector2(48, 14)
 
 [node name="Chest" type="StaticBody2D" unique_id=571104540]
 script = ExtResource("1_num40")
-possible_loot = Array[PackedScene]([ExtResource("2_pqyof"), ExtResource("3_6u8te")])
+possible_loot = Array[PackedScene]([ExtResource("2_pqyof"), ExtResource("3_6u8te"), ExtResource("4_apple")])
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=145781951]
 sprite_frames = SubResource("SpriteFrames_8hxrw")

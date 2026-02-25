@@ -40,7 +40,7 @@ func _on_yes_button_1_pressed() -> void:
 
 func _on_no_button_1_pressed() -> void:
 	$quest1_ui.visible = false
-	quest1_active = true
+	quest1_active = false
 	emit_signal("quest_menu_closed")
 	
 func stick_collected():

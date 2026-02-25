@@ -96,7 +96,7 @@ func play_animation(dir):
 				$AnimatedSprite2D.play("wd-walk")
 			if dir.x > 0.5 and dir.y > 0.5:
 				$AnimatedSprite2D.play("sd-walk")
-			if dir.x < -0.5 and dir.y > -0.5:
+			if dir.x < -0.5 and dir.y > 0.5:
 				$AnimatedSprite2D.play("sa-walk")
 			if dir.x < -0.5 and dir.y < -0.5:
 				$AnimatedSprite2D.play("wa-walk")
