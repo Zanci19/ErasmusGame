@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://c3cuugems0grf" path="res://script/apple_tree.gd" id="1_hl03t"]
 [ext_resource type="Texture2D" uid="uid://cq3ahp8jjv2tf" path="res://art/environment/survivalgame-appletree.png" id="2_jeeu4"]
+[ext_resource type="Resource" uid="uid://bpn6bhv1cpjwr" path="res://inventory/items/apple.tres" id="3_apple"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_yvmrx"]
 atlas = ExtResource("2_jeeu4")
@@ -35,6 +36,7 @@ radius = 37.12142
 
 [node name="apple_tree" type="Node2D" unique_id=1620471055]
 script = ExtResource("1_hl03t")
+item = ExtResource("3_apple")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1658338016]
 sprite_frames = SubResource("SpriteFrames_qqcon")
