@@ -9,8 +9,8 @@ func set_item(new_item: InvItem) -> void:
 func _ready() -> void:
 	$AnimationPlayer.play("fallingfromtree")
 	await get_tree().create_timer(1.5).timeout
-	$AnimationPlayer.stop() # hold position after falling
-	# now it just sits there until picked up
+	$AnimationPlayer.stop(false) # hold position after falling
+	$pick_up_area.position = Vector2(0, 18) # align collision area with fallen sprite
 
 func _on_body_entered(body: Node) -> void:
 	if collected:
