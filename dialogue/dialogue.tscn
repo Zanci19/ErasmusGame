@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://5q60s7wwjsui"]
+
+[ext_resource type="Texture2D" uid="uid://b1kpndlbybxyq" path="res://art/inventory/inventory-slot.png" id="1_k0ki1"]
+[ext_resource type="Script" uid="uid://dkiq642lhi7kn" path="res://dialogue/dialogueplayer.gd" id="1_vigd0"]
+
+[node name="Dialogue" type="Control" unique_id=1969351345]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_vigd0")
+
+[node name="NinePatchRect" type="NinePatchRect" parent="." unique_id=991514258]
+layout_mode = 0
+offset_left = -32.0
+offset_top = -50.0
+offset_right = 32.0
+offset_bottom = -15.0
+texture = ExtResource("1_k0ki1")
+patch_margin_left = 3
+patch_margin_top = 3
+patch_margin_right = 3
+patch_margin_bottom = 3
+
+[node name="Name" type="RichTextLabel" parent="NinePatchRect" unique_id=1610222093]
+layout_mode = 0
+offset_left = 1.9999999
+offset_right = 66.0
+offset_bottom = 40.0
+scale = Vector2(0.4, 0.4)
+text = "Name:"
+
+[node name="Text" type="RichTextLabel" parent="NinePatchRect" unique_id=1465439216]
+layout_mode = 0
+offset_left = 5.0
+offset_top = 6.999999
+offset_right = 188.33333
+offset_bottom = 93.666664
+scale = Vector2(0.3, 0.3)
+text = "chatting..."

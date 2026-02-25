@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://dpn50pb5ace33"]
+
+[ext_resource type="Texture2D" uid="uid://b1kpndlbybxyq" path="res://art/inventory/inventory-slot.png" id="1_dfngl"]
+[ext_resource type="Script" uid="uid://b4aoqwsjbkntl" path="res://inventory/inv_ui_slot.gd" id="1_fcwim"]
+
+[node name="inv_UI_slot" type="Panel" unique_id=712701263]
+self_modulate = Color(1, 1, 1, 0)
+custom_minimum_size = Vector2(16, 16)
+offset_right = 16.0
+offset_bottom = 16.0
+script = ExtResource("1_fcwim")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1849610742]
+position = Vector2(8, 8)
+texture = ExtResource("1_dfngl")
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=28794897]
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 0
+offset_right = 16.0
+offset_bottom = 16.0
+
+[node name="Panel" type="Panel" parent="CenterContainer" unique_id=10203307]
+layout_mode = 2
+
+[node name="item_display" type="Sprite2D" parent="CenterContainer/Panel" unique_id=745992463]
+
+[node name="Label" type="Label" parent="CenterContainer/Panel" unique_id=135126966]
+custom_minimum_size = Vector2(19, 23)
+layout_mode = 0
+offset_left = -0.9999998
+offset_top = -1.0
+offset_right = 18.0
+offset_bottom = 22.0
+scale = Vector2(0.4, 0.4)
+text = "99"
+horizontal_alignment = 2

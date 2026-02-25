@@ -1,0 +1,57 @@
+[gd_resource type="Resource" script_class="Inv" format=3 uid="uid://bi56fbictm34t"]
+
+[ext_resource type="Script" uid="uid://06hmrof1jv65" path="res://inventory/Inv_slot.gd" id="2_3c7jt"]
+[ext_resource type="Script" uid="uid://puu5m7oom1i1" path="res://inventory/inventroy.gd" id="3_a8pma"]
+
+[sub_resource type="Resource" id="Resource_ckyks"]
+script = ExtResource("2_3c7jt")
+metadata/_custom_type_script = "uid://06hmrof1jv65"
+
+[sub_resource type="Resource" id="Resource_wctj5"]
+script = ExtResource("2_3c7jt")
+metadata/_custom_type_script = "uid://06hmrof1jv65"
+
+[sub_resource type="Resource" id="Resource_a8pma"]
+script = ExtResource("2_3c7jt")
+metadata/_custom_type_script = "uid://06hmrof1jv65"
+
+[sub_resource type="Resource" id="Resource_jrobp"]
+script = ExtResource("2_3c7jt")
+metadata/_custom_type_script = "uid://06hmrof1jv65"
+
+[sub_resource type="Resource" id="Resource_jw5rv"]
+script = ExtResource("2_3c7jt")
+metadata/_custom_type_script = "uid://06hmrof1jv65"
+
+[sub_resource type="Resource" id="Resource_431qa"]
+script = ExtResource("2_3c7jt")
+metadata/_custom_type_script = "uid://06hmrof1jv65"
+
+[sub_resource type="Resource" id="Resource_per3y"]
+script = ExtResource("2_3c7jt")
+metadata/_custom_type_script = "uid://06hmrof1jv65"
+
+[sub_resource type="Resource" id="Resource_rc3e3"]
+script = ExtResource("2_3c7jt")
+metadata/_custom_type_script = "uid://06hmrof1jv65"
+
+[sub_resource type="Resource" id="Resource_rc0fg"]
+script = ExtResource("2_3c7jt")
+metadata/_custom_type_script = "uid://06hmrof1jv65"
+
+[sub_resource type="Resource" id="Resource_ruv1q"]
+script = ExtResource("2_3c7jt")
+metadata/_custom_type_script = "uid://06hmrof1jv65"
+
+[sub_resource type="Resource" id="Resource_ygtyc"]
+script = ExtResource("2_3c7jt")
+metadata/_custom_type_script = "uid://06hmrof1jv65"
+
+[sub_resource type="Resource" id="Resource_ah60s"]
+script = ExtResource("2_3c7jt")
+metadata/_custom_type_script = "uid://06hmrof1jv65"
+
+[resource]
+script = ExtResource("3_a8pma")
+slots = Array[ExtResource("2_3c7jt")]([SubResource("Resource_ckyks"), SubResource("Resource_wctj5"), SubResource("Resource_a8pma"), SubResource("Resource_jrobp"), SubResource("Resource_jw5rv"), SubResource("Resource_431qa"), SubResource("Resource_per3y"), SubResource("Resource_rc3e3"), SubResource("Resource_rc0fg"), SubResource("Resource_ruv1q"), SubResource("Resource_ygtyc"), SubResource("Resource_ah60s")])
+metadata/_custom_type_script = "uid://puu5m7oom1i1"

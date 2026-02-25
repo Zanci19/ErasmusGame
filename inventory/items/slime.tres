@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="InvItem" format=3 uid="uid://bysiifp1cb1ih"]
+
+[ext_resource type="Script" uid="uid://ddote1lrgmchv" path="res://inventory/inventory_item.gd" id="1_j5nwi"]
+[ext_resource type="Texture2D" uid="uid://h0bwqhpy2aui" path="res://art/SlimeIcon.png" id="2_fdg8p"]
+
+[resource]
+script = ExtResource("1_j5nwi")
+name = "Slime"
+texture = ExtResource("2_fdg8p")
+metadata/_custom_type_script = "uid://ddote1lrgmchv"

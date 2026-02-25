@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://ncwrn5skqif4"]
+
+[ext_resource type="Script" uid="uid://dhdukcti3s2c" path="res://loot_on_floor.gd" id="1_m6s6a"]
+[ext_resource type="Texture2D" uid="uid://h0bwqhpy2aui" path="res://art/SlimeIcon.png" id="2_rmcqt"]
+[ext_resource type="Resource" uid="uid://bysiifp1cb1ih" path="res://inventory/items/slime.tres" id="2_sfov6"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_sfov6"]
+radius = 18.0
+
+[node name="LootOnFloor" type="Area2D" unique_id=1299397730]
+collision_mask = 2
+script = ExtResource("1_m6s6a")
+item_data = ExtResource("2_sfov6")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1274734954]
+texture = ExtResource("2_rmcqt")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=730795232]
+shape = SubResource("CircleShape2D_sfov6")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="body_exited" from="." to="." method="_on_body_exited"]

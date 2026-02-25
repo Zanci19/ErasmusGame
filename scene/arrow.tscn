@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://yvsgjqlddume"]
+
+[ext_resource type="Script" uid="uid://dtl7e3h0dchyc" path="res://script/arrow.gd" id="1_yspra"]
+[ext_resource type="Texture2D" uid="uid://h6gy0scdofn0" path="res://icon.svg" id="2_phkht"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_j6l6t"]
+radius = 4.0
+height = 36.0
+
+[node name="arrow" type="Area2D" unique_id=218013853]
+scale = Vector2(0.2, 0.2)
+script = ExtResource("1_yspra")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2099223489]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-1.7751134e-09, 0.040609837)
+rotation = 1.5707964
+scale = Vector2(0.037753157, 0.265625)
+texture = ExtResource("2_phkht")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=808300483]
+rotation = 1.5707964
+shape = SubResource("CapsuleShape2D_j6l6t")
+
+[node name="VisibleOnScreenEnabler2D" type="VisibleOnScreenEnabler2D" parent="." unique_id=1456968840]
+rect = Rect2(-2, -4, 4, 8)
+
+[connection signal="screen_exited" from="VisibleOnScreenEnabler2D" to="." method="_on_visible_on_screen_enabler_2d_screen_exited"]

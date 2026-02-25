@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://do1q1n284npmu"]
+
+[ext_resource type="Script" uid="uid://dhdukcti3s2c" path="res://loot_on_floor.gd" id="1_rco85"]
+[ext_resource type="Resource" uid="uid://bpn6bhv1cpjwr" path="res://inventory/items/apple.tres" id="2_g8hmh"]
+[ext_resource type="Texture2D" uid="uid://bs26156w5584c" path="res://art/environment/apple-icon.png" id="3_rco85"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_sfov6"]
+radius = 18.0
+
+[node name="LootOnFloor_apple" type="Area2D" unique_id=1299397730]
+collision_mask = 2
+script = ExtResource("1_rco85")
+item_data = ExtResource("2_g8hmh")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1274734954]
+texture = ExtResource("3_rco85")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=730795232]
+shape = SubResource("CircleShape2D_sfov6")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="body_exited" from="." to="." method="_on_body_exited"]

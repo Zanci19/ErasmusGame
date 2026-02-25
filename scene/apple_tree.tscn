@@ -1,0 +1,56 @@
+[gd_scene format=3 uid="uid://bafencq8005ca"]
+
+[ext_resource type="Script" uid="uid://c3cuugems0grf" path="res://script/apple_tree.gd" id="1_hl03t"]
+[ext_resource type="Texture2D" uid="uid://cq3ahp8jjv2tf" path="res://art/environment/survivalgame-appletree.png" id="2_jeeu4"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yvmrx"]
+atlas = ExtResource("2_jeeu4")
+region = Rect2(40, 0, 40, 40)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mk4of"]
+atlas = ExtResource("2_jeeu4")
+region = Rect2(80, 0, 40, 40)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_qqcon"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yvmrx")
+}],
+"loop": true,
+"name": &"apples",
+"speed": 0.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mk4of")
+}],
+"loop": true,
+"name": &"no_apples",
+"speed": 0.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_v07pt"]
+radius = 37.12142
+
+[node name="apple_tree" type="Node2D" unique_id=1620471055]
+script = ExtResource("1_hl03t")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1658338016]
+sprite_frames = SubResource("SpriteFrames_qqcon")
+animation = &"no_apples"
+
+[node name="pickable_area" type="Area2D" parent="." unique_id=1465585379]
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="pickable_area" unique_id=836552400]
+shape = SubResource("CircleShape2D_v07pt")
+
+[node name="growth_timer" type="Timer" parent="." unique_id=1902835531]
+wait_time = 3.0
+
+[node name="Marker2D" type="Marker2D" parent="." unique_id=1825378214]
+
+[connection signal="body_entered" from="pickable_area" to="." method="_on_pickable_area_body_entered"]
+[connection signal="body_exited" from="pickable_area" to="." method="_on_pickable_area_body_exited"]
+[connection signal="timeout" from="growth_timer" to="." method="_on_growth_timer_timeout"]

@@ -1,0 +1,75 @@
+[gd_scene format=3 uid="uid://dtqyjw8aget07"]
+
+[ext_resource type="Script" uid="uid://vvf3e0dqp3dy" path="res://scene/chest.gd" id="1_num40"]
+[ext_resource type="PackedScene" uid="uid://ncwrn5skqif4" path="res://scene/loot_on_floor.tscn" id="2_pqyof"]
+[ext_resource type="PackedScene" uid="uid://db4gdeye8eupa" path="res://scene/stick_collectable.tscn" id="3_6u8te"]
+[ext_resource type="Texture2D" uid="uid://0ng88tsdvlhx" path="res://art/environment/Wooden Chest 2 Sprites/Wooden Chest 2 - frame  00.png" id="4_w21yn"]
+[ext_resource type="Texture2D" uid="uid://bscm1whee7pje" path="res://art/environment/Wooden Chest 2 Sprites/Wooden Chest 2 - frame  01.png" id="5_iujxo"]
+[ext_resource type="Texture2D" uid="uid://fn6ntnf1sh6j" path="res://art/environment/Wooden Chest 2 Sprites/Wooden Chest 2 - frame  02.png" id="6_isxdh"]
+[ext_resource type="Texture2D" uid="uid://degs0h0f88d5n" path="res://art/environment/Wooden Chest 2 Sprites/Wooden Chest 2 - frame  03.png" id="7_h6sn0"]
+[ext_resource type="Texture2D" uid="uid://bsbwa5nksl2qo" path="res://art/environment/Wooden Chest 2 Sprites/Wooden Chest 2 - frame  04.png" id="8_b80yv"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_8hxrw"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_w21yn")
+}],
+"loop": false,
+"name": &"closed",
+"speed": 1.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_w21yn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_iujxo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_isxdh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_h6sn0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_b80yv")
+}],
+"loop": false,
+"name": &"opened",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_06e2a"]
+size = Vector2(48, 26)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_gnfq1"]
+radius = 65.9242
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_d75my"]
+size = Vector2(48, 14)
+
+[node name="Chest" type="StaticBody2D" unique_id=571104540]
+script = ExtResource("1_num40")
+possible_loot = Array[PackedScene]([ExtResource("2_pqyof"), ExtResource("3_6u8te")])
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=145781951]
+sprite_frames = SubResource("SpriteFrames_8hxrw")
+animation = &"closed"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1169471149]
+position = Vector2(0, 3)
+shape = SubResource("RectangleShape2D_06e2a")
+
+[node name="InteractionArea" type="Area2D" parent="." unique_id=1192308861]
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="InteractionArea" unique_id=1407592232]
+shape = SubResource("CircleShape2D_gnfq1")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=1459268650]
+position = Vector2(0, 8)
+shape = SubResource("RectangleShape2D_d75my")
+
+[connection signal="body_entered" from="InteractionArea" to="." method="_on_interaction_area_body_entered"]
+[connection signal="body_exited" from="InteractionArea" to="." method="_on_interaction_area_body_exited"]

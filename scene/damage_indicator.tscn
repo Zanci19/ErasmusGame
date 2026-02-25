@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://ccvxggg746its"]
+
+[ext_resource type="Script" uid="uid://chjk2g4twwlnr" path="res://scene/damage_indicator.gd" id="1_wsbi4"]
+
+[node name="DamageIndicator" type="Node2D" unique_id=305004607]
+script = ExtResource("1_wsbi4")
+
+[node name="Label" type="Label" parent="." unique_id=172556833]
+offset_left = -21.0
+offset_top = -57.0
+offset_right = 19.0
+offset_bottom = -26.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_font_sizes/font_size = 22
+text = "100"

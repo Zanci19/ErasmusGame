@@ -1,0 +1,123 @@
+[gd_scene format=3 uid="uid://c4h16iffo4rd6"]
+
+[ext_resource type="Script" uid="uid://bji5unnkb14rs" path="res://scene/npc_quest.gd" id="1_dv85n"]
+[ext_resource type="Texture2D" uid="uid://b1kpndlbybxyq" path="res://art/inventory/inventory-slot.png" id="1_ie5ly"]
+
+[node name="npc_quest" type="Control" unique_id=532978104]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_dv85n")
+
+[node name="quest1_ui" type="NinePatchRect" parent="." unique_id=89628682]
+layout_mode = 0
+offset_left = -32.0
+offset_top = -50.0
+offset_right = 32.0
+offset_bottom = -15.0
+texture = ExtResource("1_ie5ly")
+patch_margin_left = 3
+patch_margin_top = 3
+patch_margin_right = 3
+patch_margin_bottom = 3
+
+[node name="Name" type="RichTextLabel" parent="quest1_ui" unique_id=146014383]
+layout_mode = 0
+offset_left = 1.9999999
+offset_right = 154.49998
+offset_bottom = 40.0
+scale = Vector2(0.4, 0.4)
+text = "Worker Quest:"
+
+[node name="Text" type="RichTextLabel" parent="quest1_ui" unique_id=73519503]
+layout_mode = 0
+offset_left = 5.0
+offset_top = 8.999999
+offset_right = 188.33333
+offset_bottom = 88.99999
+scale = Vector2(0.3, 0.3)
+text = "could you go pick up 3 sticks off the ground?"
+
+[node name="yesButton1" type="Button" parent="quest1_ui" unique_id=2098526134]
+modulate = Color(0.2901961, 1, 0, 1)
+layout_mode = 0
+offset_left = 17.0
+offset_top = 23.0
+offset_right = 51.0
+offset_bottom = 54.0
+scale = Vector2(0.3, 0.3)
+text = "yes"
+
+[node name="noButton1" type="Button" parent="quest1_ui" unique_id=716826037]
+modulate = Color(1, 0, 0, 1)
+layout_mode = 0
+offset_left = 35.0
+offset_top = 23.0
+offset_right = 66.0
+offset_bottom = 54.0
+scale = Vector2(0.3, 0.3)
+text = "No"
+
+[node name="no_quest" type="NinePatchRect" parent="." unique_id=1581592617]
+visible = false
+layout_mode = 0
+offset_left = -32.0
+offset_top = -50.0
+offset_right = 32.0
+offset_bottom = -15.0
+texture = ExtResource("1_ie5ly")
+patch_margin_left = 3
+patch_margin_top = 3
+patch_margin_right = 3
+patch_margin_bottom = 3
+
+[node name="Name" type="RichTextLabel" parent="no_quest" unique_id=2082177074]
+layout_mode = 0
+offset_left = 1.9999999
+offset_right = 154.49998
+offset_bottom = 40.0
+scale = Vector2(0.4, 0.4)
+text = "Worker Quest:"
+
+[node name="Text" type="RichTextLabel" parent="no_quest" unique_id=461411200]
+layout_mode = 0
+offset_left = 4.0000014
+offset_top = 8.999999
+offset_right = 190.66666
+offset_bottom = 88.99999
+scale = Vector2(0.3, 0.3)
+text = "no quest available right now come back later!"
+
+[node name="finished_quest" type="NinePatchRect" parent="." unique_id=502077077]
+visible = false
+layout_mode = 0
+offset_left = -32.0
+offset_top = -50.0
+offset_right = 32.0
+offset_bottom = -15.0
+texture = ExtResource("1_ie5ly")
+patch_margin_left = 3
+patch_margin_top = 3
+patch_margin_right = 3
+patch_margin_bottom = 3
+
+[node name="Name" type="RichTextLabel" parent="finished_quest" unique_id=1189818513]
+layout_mode = 0
+offset_left = 1.9999999
+offset_right = 154.49998
+offset_bottom = 40.0
+scale = Vector2(0.4, 0.4)
+text = "Worker:"
+
+[node name="Text" type="RichTextLabel" parent="finished_quest" unique_id=1864770321]
+layout_mode = 0
+offset_left = 5.0
+offset_top = 8.999999
+offset_right = 188.33333
+offset_bottom = 88.99999
+scale = Vector2(0.3, 0.3)
+text = "Good job!! U did it nice, thank you for helping me!"
+
+[connection signal="pressed" from="quest1_ui/yesButton1" to="." method="_on_yes_button_1_pressed"]
+[connection signal="pressed" from="quest1_ui/noButton1" to="." method="_on_no_button_1_pressed"]

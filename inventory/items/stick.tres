@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="InvItem" format=3 uid="uid://ctacyc3ot10k8"]
+
+[ext_resource type="Script" uid="uid://ddote1lrgmchv" path="res://inventory/inventory_item.gd" id="1_b46qi"]
+[ext_resource type="Texture2D" uid="uid://cn6c0o5iygoww" path="res://art/environment/stick-icon.png" id="2_lgsvo"]
+
+[resource]
+script = ExtResource("1_b46qi")
+name = "Stick"
+texture = ExtResource("2_lgsvo")
+metadata/_custom_type_script = "uid://ddote1lrgmchv"
